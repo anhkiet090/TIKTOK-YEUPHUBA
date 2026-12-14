@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Chạy toàn bộ dự án (Frontend + Backend)",
+      "type": "shell",
+      "command": "npm run dev",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Cài đặt thư viện (Frontend & Backend)",
+      "type": "shell",
+      "command": "npm install && cd server && npm install",
+      "problemMatcher": []
+    }
+  ]
+}

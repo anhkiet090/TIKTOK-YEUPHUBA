@@ -1,0 +1,100 @@
+{
+  "profile": {
+    "brandName": "Yêu Phú Ba",
+    "tiktokHandle": "@yeuphuba1",
+    "tiktokUrl": "https://www.tiktok.com/@yeuphuba1",
+    "tagline": "Kể chuyện bằng khung hình dọc, giữ trọn cảm xúc thật.",
+    "shortBio": "Không gian lưu giữ những thước phim đời thường, góc nhìn sáng tạo và hành trình kết nối cộng đồng của Yêu Phú Ba trên TikTok.",
+    "story": "Yêu Phú Ba bắt đầu từ mong muốn ghi lại những khoảnh khắc giản dị nhưng giàu chiều sâu trong cuộc sống hằng ngày. Thay vì chạy theo trào lưu ngắn hạn, kênh tập trung vào nhịp kể chuyện chậm rãi, hình ảnh chỉn chu và cảm xúc chân thành.",
+    "creativeDirection": "Ưu tiên ánh sáng tự nhiên, bố cục khung hình điện ảnh 9:16, âm thanh mộc mạc và nội dung mang lại giá trị tinh thần hoặc góc nhìn mới cho người xem.",
+    "personality": "Gần gũi, tinh tế, chỉn chu và tôn trọng trải nghiệm người xem.",
+    "heroImageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80",
+    "avatarImageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+    "contactEmail": "lienhe@yeuphuba1.vn",
+    "socialLinks": [
+      {
+        "platform": "TikTok",
+        "label": "TikTok Chính Thức (@yeuphuba1)",
+        "url": "https://www.tiktok.com/@yeuphuba1"
+      },
+      {
+        "platform": "Facebook",
+        "label": "Fanpage Yêu Phú Ba",
+        "url": ""
+      },
+      {
+        "platform": "YouTube",
+        "label": "Kênh YouTube Yêu Phú Ba",
+        "url": ""
+      },
+      {
+        "platform": "Instagram",
+        "label": "Instagram Yêu Phú Ba",
+        "url": ""
+      }
+    ],
+    "stats": [
+      {
+        "id": "followers",
+        "label": "Người theo dõi TikTok",
+        "value": "Chờ cập nhật",
+        "source": "Chủ kênh cập nhật trong trang Quản trị"
+      },
+      {
+        "id": "videos",
+        "label": "Video đã xuất bản",
+        "value": "Chờ cập nhật",
+        "source": "Đồng bộ từ Thư viện Video"
+      },
+      {
+        "id": "likes",
+        "label": "Lượt thích tích lũy",
+        "value": "Chờ cập nhật",
+        "source": "Chủ kênh cập nhật trong trang Quản trị"
+      }
+    ]
+  },
+  "categories": [
+    "Khám phá & Trải nghiệm",
+    "Đời sống & Góc nhìn",
+    "Hậu trường sáng tạo",
+    "Chia sẻ truyền cảm hứng"
+  ],
+  "videos": [
+    {
+      "id": "mau-video-01",
+      "title": "Khung hình đầu tiên — Giới thiệu hành trình Yêu Phú Ba",
+      "description": "Mẫu trình bày video chuẩn tỷ lệ 9:16. Chủ kênh có thể vào trang Quản trị (/admin) để thay bằng liên kết video TikTok thật và ảnh bìa riêng.",
+      "category": "Chia sẻ truyền cảm hứng",
+      "tiktokUrl": "https://www.tiktok.com/@yeuphuba1",
+      "tiktokVideoId": "",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80",
+      "publishedAt": "2026-12-01",
+      "views": null,
+      "featured": true,
+      "isPlaceholder": true
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-01",
+      "year": "2026",
+      "title": "Ra mắt Nền tảng Thương hiệu Cá nhân Yêu Phú Ba",
+      "description": "Xây dựng ngôi nhà số riêng biệt cho cộng đồng người xem, tổng hợp thư viện video chọn lọc và trợ lý PHÚ BA AI.",
+      "source": "Dữ liệu khởi tạo dự án Yêu Phú Ba"
+    }
+  ],
+  "knowledgeBase": [
+    {
+      "id": "kb-01",
+      "topic": "Giới thiệu kênh",
+      "content": "Yêu Phú Ba là kênh sáng tạo nội dung TikTok (@yeuphuba1) theo phong cách kể chuyện điện ảnh, gần gũi và chỉn chu bằng tiếng Việt."
+    },
+    {
+      "id": "kb-02",
+      "topic": "Liên hệ hợp tác",
+      "content": "Đối tác và khán giả có thể gửi tin nhắn trực tiếp qua trang Liên hệ trên website hoặc email chính thức do chủ kênh cung cấp."
+    }
+  ],
+  "contacts": []
+}

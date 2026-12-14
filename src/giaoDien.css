@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   KIỂU DÙNG CHUNG — các "khối dựng sẵn" đặt tên tiếng Việt để dễ tìm, dễ sửa.
+   Muốn đổi nút / thẻ / ô nhập trên toàn web → chỉ sửa ở đây.
+   ============================================================================ */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    background-color: theme('colors.nen');
+    color: theme('colors.chu');
+    font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  }
+  body {
+    @apply bg-nen text-chu antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.ngoc');
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  /* ----- Khung chứa nội dung chuẩn (căn lề đồng nhất mọi trang) ----- */
+  .khung-trang {
+    @apply mx-auto w-full max-w-7xl px-5 lg:px-8;
+  }
+
+  /* ----- Thẻ / khung nội dung ----- */
+  .the {
+    @apply rounded-2xl border border-vien bg-noi;
+  }
+
+  /* ----- Nút bấm ----- */
+  .nut-hong {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-hong px-6 py-3 text-sm font-semibold text-chu transition-colors hover:bg-hongDam disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .nut-vien {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-vien bg-transparent px-6 py-3 text-sm font-semibold text-chu transition-colors hover:border-chu hover:bg-noi2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .nut-nho {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-vien px-3.5 py-1.5 text-xs font-medium text-chu transition-colors hover:border-chu hover:bg-noi2;
+  }
+
+  /* ----- Ô nhập liệu ----- */
+  .o-nhap {
+    @apply w-full rounded-xl border border-vien bg-noi2 px-4 py-3 text-sm text-chu placeholder:text-mo/70 transition-colors focus:border-ngoc focus:outline-none;
+  }
+  .nhan-o-nhap {
+    @apply mb-2 block text-sm font-medium text-chu;
+  }
+
+  /* ----- Viên thuốc lọc / thẻ nhãn ----- */
+  .nhan-the {
+    @apply inline-flex items-center rounded-full bg-chu/10 px-2.5 py-1 text-xs font-medium text-chu;
+  }
+  .vien-loc {
+    @apply rounded-full border border-vien bg-noi px-4 py-2 text-sm text-mo transition-colors hover:border-chu hover:text-chu;
+  }
+  .vien-loc-chon {
+    @apply rounded-full border border-hong bg-hong px-4 py-2 text-sm font-semibold text-chu;
+  }
+
+  /* ----- Hiệu ứng "lệch màu" đặc trưng TikTok (xanh ngọc + hồng) ----- */
+  .chu-lech-mau {
+    text-shadow: -2px 0 theme('colors.ngoc'), 2px 0 theme('colors.hong');
+  }
+}
+
+/* Chuyển động vào trang — chỉ chạy một lần ở phần đầu trang chủ */
+@media (prefers-reduced-motion: no-preference) {
+  .hieu-ung-vao {
+    animation: vaoTrang 0.6s ease-out both;
+  }
+  @keyframes vaoTrang {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Thanh cuộn tối */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: theme('colors.nen');
+}
+::-webkit-scrollbar-thumb {
+  background: theme('colors.vien');
+  border-radius: 9999px;
+  border: 2px solid theme('colors.nen');
+}
+::-webkit-scrollbar-thumb:hover {
+  background: theme('colors.mo');
+}
